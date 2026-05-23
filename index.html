@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio visualization</title>
+
+    <script src="audioData.js" defer></script>
+</head>
+<body>
+
+    <h1>Audio Wave Data</h1>
+
+
+    <audio id="audio" controls>
+        <source src="Goukisan - Unity Through Sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="myCanvas" width="1000" height="1000" style="border:1px solid #000000;">
+    </canvas>
+
+    <input id="audioFileInput" type="file" accept="audio/*" style="display:none" onchange="handleAudioFileChange(event)">
+    <button id="changeAudio" onclick="document.getElementById('audioFileInput').click()">
+        Change Audio
+    </button>
+</body>
+</html>
